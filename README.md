@@ -20,6 +20,6 @@
 
 ## 参考与许可
 
-代码和原部署说明来自 [cmliu/edgetunnel](https://github.com/cmliu/edgetunnel)，其基础项目为 [zizifn/edgetunnel](https://github.com/zizifn/edgetunnel)。上游列出的其他代码引用与鸣谢保留在 README.upstream.md 文末。
+代码和原部署说明来自 [cmliu/edgetunnel](https://github.com/cmliu/edgetunnel)，其基础项目为 [zizifn/edgetunnel](https://github.com/zizifn/edgetunnel)。上游列出的其他代码引用与鸣谢保留在 [上游说明](README.upstream.md)文末。
 
 许可文件：[LICENSE](LICENSE)。
